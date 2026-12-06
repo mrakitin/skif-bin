@@ -5,7 +5,10 @@ A personal collection of utility scripts written during Max Rakitin's
 computational materials science (2008–2013) at
 [South Ural State University](https://www.susu.ru/en),
 used on the university's
-[SKIF-Ural](https://www.top500.org/system/175584/) supercomputer. The scripts mainly support
+[SKIF-Ural](https://www.top500.org/system/175584/),
+[SKIF-Aurora](https://www.top500.org/system/177384/) and
+[Tornado SUSU](https://supercomputer.susu.ru/en/us/tornado_susu/)
+supercomputers. The scripts mainly support
 [WIEN2k](http://www.wien2k.at/) DFT calculations of iron alloys with hydrogen.
 
 This repository is an archive: everything was committed as a single snapshot
