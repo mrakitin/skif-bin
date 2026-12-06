@@ -79,3 +79,7 @@ Not related to the research:
   so they won't run on Python 3 as written.
 - **No tests, build or docs:** documentation is limited to the help text
   inside some scripts.
+
+## License
+
+BSD 3-Clause License. See [LICENSE](LICENSE).
