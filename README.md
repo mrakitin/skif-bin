@@ -79,3 +79,11 @@ Not related to the research:
   so they won't run on Python 3 as written.
 - **No tests, build or docs:** documentation is limited to the help text
   inside some scripts.
+
+## License
+
+BSD 3-Clause License. See [LICENSE](LICENSE).
+
+`configure_int` (by Morteza Jamal) and `wien2k08_init_lapw` (a modified
+WIEN2k script) were not written by the repository author and keep their
+original authors' terms; the BSD license does not apply to them.
