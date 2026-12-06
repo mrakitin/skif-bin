@@ -1,6 +1,6 @@
 # skif-bin
 
-A personal collection of utility scripts written during
+A personal collection of utility scripts written during Max Rakitin's
 [Ph.D. research](https://old.susu.ru/sites/default/files/dissertation/rakitin_maksim_sergeevich.pdf) in
 computational materials science (2008–2013) at
 [South Ural State University](https://www.susu.ru/en),
