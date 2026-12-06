@@ -1,7 +1,8 @@
 # skif-bin
 
 A personal collection of utility scripts written during PhD research in
-computational materials science (2008–2013) at South Ural State University,
+computational materials science (2008–2013) at
+[South Ural State University](https://www.susu.ru/en),
 used on the university's
 [SKIF-Ural](https://www.top500.org/system/175584/) supercomputer. The scripts mainly support
 [WIEN2k](http://www.wien2k.at/) DFT calculations of iron alloys with hydrogen.
