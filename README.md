@@ -70,9 +70,6 @@ Not related to the research:
 
 ## Caveats
 
-- **Binaries and installers are committed:** `backrun` (Linux ELF),
-  `cpp/*.exe`, Windows installers for xlrd and xlwt, a PDF and an Origin
-  `.opj` project.
 - **Hardcoded paths:** scripts assume the original cluster layout, such as
   `$HOME/myqueue` and `$HOME/bin/skif-bin/...`.
 - **Python 2 only:** the Python scripts use `print` statements and `file()`,
