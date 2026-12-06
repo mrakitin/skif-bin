@@ -2,7 +2,8 @@
 
 A personal collection of utility scripts written during PhD research in
 computational materials science (2008–2013) at South Ural State University,
-used on the university's SKIF-Ural supercomputer. The scripts mainly support
+used on the university's
+[SKIF-Ural](https://www.top500.org/system/175584/) supercomputer. The scripts mainly support
 [WIEN2k](http://www.wien2k.at/) DFT calculations of iron alloys with hydrogen.
 
 This repository is an archive: everything was committed as a single snapshot
